@@ -1,0 +1,30 @@
+{
+  "years": 10,
+  "end_date": "2026-12-07",
+  "tickers": [
+    "NIFTYBEES.NS",
+    "JUNIORBEES.NS",
+    "MID150BEES.NS",
+    "HDFCSML250.NS",
+    "GOLDBEES.NS"
+  ],
+  "best_value": 3.0010239560228724,
+  "constraints": {
+    "gold_max": 0.15,
+    "others_min": 0.15
+  },
+  "optimal_ratios": {
+    "NIFTYBEES.NS": 0.34279242547142486,
+    "JUNIORBEES.NS": 0.21082821065581336,
+    "MID150BEES.NS": 0.15079461712597614,
+    "HDFCSML250.NS": 0.15040498056430432,
+    "GOLDBEES.NS": 0.1451797661824813
+  },
+  "optimal_ratios_list": [
+    0.34279242547142486,
+    0.21082821065581336,
+    0.15079461712597614,
+    0.15040498056430432,
+    0.1451797661824813
+  ]
+}

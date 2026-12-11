@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "index-mix-track": {
+      "command": "uv",
+      "args": ["run", "python", "mcp_server.py"],
+      "cwd": "/home/tech_mike/Downloads/my_stuff/ind_mix_track"
+    }
+  }
+}
